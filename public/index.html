@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Трекер привычек</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"><p style="text-align:center;margin-top:40px">Загрузка...</p></div>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script>
+    if (!window.Vue) document.getElementById('app').innerHTML =
+      '<p style="text-align:center;margin-top:40px;color:#dc2626">Не удалось загрузить Vue с CDN. Проверьте подключение к интернету и обновите страницу.</p>';
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
